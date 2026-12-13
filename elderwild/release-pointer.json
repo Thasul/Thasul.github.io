@@ -1,0 +1,13 @@
+{
+  "version": "195.2.2",
+  "title": "Installer Integrity Repair",
+  "notes": "Corrected embedded archive length and SHA-256 checks for both installers. Gameplay remains V195.2.",
+  "direct": {
+    "size": 23576576,
+    "sha256": "7dabc36756514629ed61362082323f89798bec955ba0841ddd13a9e67b7c99fd"
+  },
+  "launcher": {
+    "size": 23576576,
+    "sha256": "7448062af5decaa71b9ebf572d48954bca1b9d3efd6bbbedb0f4f9fc6c8c1eba"
+  }
+}
