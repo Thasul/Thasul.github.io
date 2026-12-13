@@ -1,13 +1,13 @@
 {
-  "version": "195.2.2",
-  "title": "Installer Integrity Repair",
-  "notes": "Corrected embedded archive length and SHA-256 checks for both installers. Gameplay remains V195.2.",
+  "version": "195.2.3",
+  "title": "Download portal",
+  "notes": "Elderwild standalone and Waystone launcher builds.",
   "direct": {
-    "size": 23576576,
-    "sha256": "7dabc36756514629ed61362082323f89798bec955ba0841ddd13a9e67b7c99fd"
+    "size": 23577088,
+    "sha256": "9fc5b79493c6a415d56d7985fed02e0abb8e019421f3e3abda4d6fb6b99db010"
   },
   "launcher": {
-    "size": 23576576,
-    "sha256": "7448062af5decaa71b9ebf572d48954bca1b9d3efd6bbbedb0f4f9fc6c8c1eba"
+    "size": 23577088,
+    "sha256": "8c2ab70c10cb49eb1568152aa1953b873a9b7de6d1ca9dc40d912d99f7ec4b17"
   }
 }
